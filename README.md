@@ -1,12 +1,16 @@
-# SOLAGA — Sky & Sunlight Palette Example
+# SOLAGA — Open HTML5 Canvas & Pixel-Art Utilities
 
-Tiny standalone code sample from **SOLAGA — Pixel Edition** by **Astraven Games**.
+Standalone, zero-dependency HTML5 Canvas rendering utilities extracted from the indie RPG **SOLAGA** (Web / Windows / Android).
 
-![SOLAGA Preview](preview.jpg)
+![SOLAGA Preview](./world_game_itch.png)
 
-## What is here
-- `sky-palette.js` — lightweight JavaScript time-of-day sky gradient sampler (`dawn → noon → dusk → midnight`).
+## Live Project & Media
+- **Play on itch.io:** https://astravengames.itch.io/solaga
+- **Gameplay Trailer:** https://youtu.be/FCKzyl-3UsA
+- **Community / Devlogs:** https://t.me/AstravenGames
 
-## License & Ownership
-© 2026 **Astraven Games**. All rights reserved.  
-This repository contains only a small public showcase snippet for developer verification and portfolio preview.
+## Included
+- `sky-palette.js` — lightweight procedural sky & sunlight gradient sampler for Canvas/WebGL loops.
+
+## Credits
+Maintained by **AstravenGames**. Built & iterated with **OpenAI Codex** (credited in project devlogs and in-game credits).
